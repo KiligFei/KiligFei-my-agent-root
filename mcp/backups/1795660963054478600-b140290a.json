@@ -1,0 +1,20 @@
+{
+  "id": "1795660963054478600-b140290a",
+  "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "claude",
+  "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.claude.json",
+  "before": {
+    "figma-mcp-go": null
+  },
+  "after": {
+    "figma-mcp-go": {
+      "args": [
+        "-y",
+        "@vkhanhqui/figma-mcp-go@latest"
+      ],
+      "command": "npx",
+      "type": "stdio"
+    }
+  },
+  "ownership": {}
+}

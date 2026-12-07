@@ -1,0 +1,1 @@
+import{I as e}from"./PageHeader--lAr1IlA.js";var t=e(`chevron-up`,[[`path`,{d:`m18 15-6-6-6 6`,key:`153udz`}]]);export{t};
