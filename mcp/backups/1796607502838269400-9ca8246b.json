@@ -1,0 +1,19 @@
+{
+  "id": "1796607502838269400-9ca8246b",
+  "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "pi",
+  "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.pi\\agent\\mcp.json",
+  "before": {
+    "figma-mcp-go": null
+  },
+  "after": {
+    "figma-mcp-go": {
+      "args": [
+        "-y",
+        "@vkhanhqui/figma-mcp-go@latest"
+      ],
+      "command": "npx"
+    }
+  },
+  "ownership": {}
+}

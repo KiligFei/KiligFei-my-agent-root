@@ -1,0 +1,19 @@
+{
+  "id": "1796607502795741800-05183055",
+  "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "codex",
+  "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.codex\\config.toml",
+  "before": {
+    "figma-mcp-go": null
+  },
+  "after": {
+    "figma-mcp-go": {
+      "args": [
+        "-y",
+        "@vkhanhqui/figma-mcp-go@latest"
+      ],
+      "command": "npx"
+    }
+  },
+  "ownership": {}
+}

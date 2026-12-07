@@ -1,10 +1,34 @@
 {
   "version": 1,
   "entries": {
+    "24bdf45972f2c4105f9411c4cc582b4bee4385ff245d5ded82a09d8477fa6f64": {
+      "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+      "target": "gemini",
+      "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.gemini\\settings.json",
+      "name": "figma-mcp-go",
+      "hash": "e0193164f70b858bdd458a50f7631fdf97791e158830ca7c88c62478adaf1239",
+      "root": ""
+    },
+    "2e213d1e8730a32a9d482f6117612f34cfbd15f9a4b9336f2821d2591ed08785": {
+      "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+      "target": "pi",
+      "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.pi\\agent\\mcp.json",
+      "name": "figma-mcp-go",
+      "hash": "e0193164f70b858bdd458a50f7631fdf97791e158830ca7c88c62478adaf1239",
+      "root": ""
+    },
     "376c31ec732835eba398c3389df43c12abad6fc7965d5f26ad8d47fb5d7e658b": {
       "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
       "target": "claude",
       "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.claude.json",
+      "name": "figma-mcp-go",
+      "hash": "e0193164f70b858bdd458a50f7631fdf97791e158830ca7c88c62478adaf1239",
+      "root": ""
+    },
+    "3c734bd941abf2667fbd3ecb51c7c6a029bb2b7ef03a3f15379feaa6cf67f024": {
+      "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+      "target": "codex",
+      "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.codex\\config.toml",
       "name": "figma-mcp-go",
       "hash": "e0193164f70b858bdd458a50f7631fdf97791e158830ca7c88c62478adaf1239",
       "root": ""

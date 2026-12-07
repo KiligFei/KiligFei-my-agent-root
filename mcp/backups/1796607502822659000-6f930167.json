@@ -1,0 +1,19 @@
+{
+  "id": "1796607502822659000-6f930167",
+  "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "gemini",
+  "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.gemini\\settings.json",
+  "before": {
+    "figma-mcp-go": null
+  },
+  "after": {
+    "figma-mcp-go": {
+      "args": [
+        "-y",
+        "@vkhanhqui/figma-mcp-go@latest"
+      ],
+      "command": "npx"
+    }
+  },
+  "ownership": {}
+}
