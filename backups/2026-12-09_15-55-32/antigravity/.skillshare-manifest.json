@@ -1,0 +1,21 @@
+{
+  "managed": {
+    "agent-browser": "symlink",
+    "antfu": "symlink",
+    "antfu-query": "symlink",
+    "antfu-simplify": "symlink",
+    "ast-grep": "symlink",
+    "check-work": "symlink",
+    "code-review": "symlink",
+    "create-skill": "symlink",
+    "docx": "symlink",
+    "help": "symlink",
+    "imagine": "symlink",
+    "pptx": "symlink",
+    "skillshare": "symlink",
+    "vite": "symlink",
+    "vue": "symlink",
+    "xlsx": "symlink"
+  },
+  "updated_at": "2026-12-09T15:49:52.7227181+08:00"
+}

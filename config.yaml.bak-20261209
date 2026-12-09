@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/runkids/skillshare/main/schemas/config.schema.json
+
+sources:
+  skills: C:\Users\we.DESKTOP-RI1M6TQ\AppData\Roaming\skillshare\skills
+  agents: C:\Users\we.DESKTOP-RI1M6TQ\AppData\Roaming\skillshare\agents
+
+git_root: root
+
+mode: merge
+
+targets:
+  antigravity:
+    skills:
+      path: C:\Users\we.DESKTOP-RI1M6TQ\.gemini\config\skills
+  antigravity-cli:
+    skills:
+      path: C:\Users\we.DESKTOP-RI1M6TQ\.gemini\antigravity-cli\skills
+      enabled: false
+  claude:
+    skills:
+      path: C:\Users\we.DESKTOP-RI1M6TQ\.claude\skills
+  codex:
+    skills:
+      path: C:\Users\we.DESKTOP-RI1M6TQ\.agents\skills
+      enabled: false
+  deepseek-harness:
+    skills:
+      path: C:\Users\we.DESKTOP-RI1M6TQ\.dsh\skills
+      enabled: false
+  gemini:
+    skills:
+      path: C:\Users\we.DESKTOP-RI1M6TQ\.gemini\skills
+      enabled: false
+  pi:
+    skills:
+      path: C:\Users\we.DESKTOP-RI1M6TQ\.pi\agent\skills
+      enabled: false
+  universal:
+    skills:
+      path: C:\Users\we.DESKTOP-RI1M6TQ\.agents\skills
+
+mcp:
+  servers:
+    figma-mcp-go:
+      transport: stdio
+      command: npx
+      args:
+        - -y
+        - '@vkhanhqui/figma-mcp-go@latest'
+      targets:
+        - claude
+        - codex
+        - antigravity
+        - gemini
+        - pi
+
+ignore:
+  - .DS_Store
+  - .git/
+  - __pycache__/
+
+audit:
+  block_threshold: CRITICAL

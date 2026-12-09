@@ -899,3 +899,10 @@
 {"ts":"2026-12-09T15:35:22+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"kind":"","scope":"ui","targets_failed":0,"targets_total":8},"status":"ok","ms":394}
 {"ts":"2026-12-09T15:37:49+08:00","cmd":"mcp configure","args":{"scope":"ui"},"status":"ok","ms":27}
 {"ts":"2026-12-09T15:37:54+08:00","cmd":"mcp configure","args":{"scope":"ui"},"status":"ok","ms":144}
+{"ts":"2026-12-09T15:38:47+08:00","cmd":"push","args":{"dry_run":false,"message":"Update skills","scope":"ui"},"status":"ok","ms":11301}
+{"ts":"2026-12-09T15:49:01+08:00","cmd":"target","args":{"action":"settings","copies":0,"kept":0,"name":"antigravity-cli","removed":16,"scope":"ui","skills_enabled":false},"status":"ok","ms":122}
+{"ts":"2026-12-09T15:49:08+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"kind":"","scope":"ui","targets_failed":0,"targets_total":8},"status":"ok","ms":258}
+{"ts":"2026-12-09T15:49:47+08:00","cmd":"target","args":{"action":"settings","name":"antigravity","scope":"ui","skills_enabled":true},"status":"ok","ms":40}
+{"ts":"2026-12-09T15:49:52+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"kind":"","scope":"ui","targets_failed":0,"targets_total":8},"status":"ok","ms":267}
+{"ts":"2026-12-09T15:55:24+08:00","cmd":"sync","args":{"dry_run":true,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":270}
+{"ts":"2026-12-09T15:55:33+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":656}
