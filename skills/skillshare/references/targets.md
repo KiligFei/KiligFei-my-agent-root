@@ -62,11 +62,23 @@ Built-in skills targets: `claw` uses `~/.claw/skills` globally and `.claw/skills
 `.dsh/skills` in projects; `gitlab-duo` uses `~/.gitlab/duo/skills` globally and
 `skills` in projects. Windows Duo defaults to `%APPDATA%\GitLab\duo\skills`.
 Run skillshare with the same `CLAW_CONFIG_HOME`, `DSH_HOME`, `GLAB_CONFIG_DIR`, or `XDG_CONFIG_HOME`
-overrides as the tool; an explicit skills path stays pinned. Other native overrides,
+overrides as the tool (and the tool folder variables under "Targets under ~/.config"); an explicit skills path stays pinned. Other native overrides,
 including `DSH_AGENTS_HOME`, require an explicit target path.
 Duo must enable experimental global discovery with
 `glab duo cli --enable-global-skills true` or `GITLAB_ENABLE_GLOBAL_SKILLS=true`.
 Both tools also read the default shared `~/.agents/skills` directory.
+
+## Targets under ~/.config
+
+With an absolute `XDG_CONFIG_HOME`, skillshare moves the `~/.config` folders of `crush` (`crush`, `agents`), `kilocode` (`kilo`), `muse` and `opencode` under it on every platform, `goose` on Linux and macOS, and `zed` on Linux. Run skillshare with the tool's value. A skills or agents path in `config.yaml` that is the `~/.config` default moves too; any other path stays as written. `init`, `target add` and the dashboard save the default, not the folder a variable gives.
+
+Each tool's own absolute folder variable wins over `XDG_CONFIG_HOME`: `OPENCODE_CONFIG_DIR` moves OpenCode's skills, agents and `AGENTS.md`; `KILO_CONFIG_DIR` moves only Kilo's `AGENTS.md`; `GOOSE_PATH_ROOT` moves `.goosehints` and the scanned `~/.config/goose/skills` to `<root>/config`; `CRUSH_SKILLS_DIR` moves Crush's skills. Give absolute values: Goose ignores relative ones and the others resolve them from where the tool starts. Without `CRUSH_SKILLS_DIR`, Crush's `options.global_skills_paths` (`~` and leading `$VAR` expanded) in its system, global or data `crush.json` (`CRUSH_GLOBAL_CONFIG`, `CRUSH_GLOBAL_DATA` honored), or in plain top-level `option global-skill-path` lines of its global `crushrc` and plugins (read, never run; reading stops at a line that may `exit` or `return`), does the same: skills go to Crush's own skills folder if listed, else the first entry. Other lines (conditions, loops, functions, commands, script-set variables) are skipped; pin an explicit skills path then. A project's own Crush config does not move the target; if it sets the list, the target's folder must be in it. An `OPENCODE_CONFIG_DIR` equal to an OpenCode account's `config_dir` leaves the plain target in OpenCode's own folder.
+
+## CUGA Agent
+
+`cuga` is a project target only: `.cuga/skills`. CUGA reads it only with
+`[skills] enabled = true` in its `settings.toml` and while `[skills] root` keeps
+its default `cuga`.
 
 ## Skills Off
 
@@ -91,6 +103,8 @@ When `sync` warns that two targets "sync skills to <folder> with different setti
 sync undoes the other", run the `skillshare target <name> --skills=false` it prints. For a
 project target (`<project>@<tool>`) it prints `skillshare project edit <root> --target <other tools>`,
 which drops only that tool, or `--no-skills` when it is the project's only target.
+When the kept target "syncs no skills" (a project that declares none), it only prunes the
+folder; stop the other targets with the printed command.
 
 ## Skill Listing Limit
 
@@ -158,6 +172,7 @@ projects:
 
 - Shows up in `sync`/`status`/`diff` as `<name>@<target>` (e.g. `shop-web@claude`). Tools sharing a folder (`.agents/skills`) are one target.
 - A missing folder is skipped with a warning, never recreated.
+- With agents on, a tool with no project agents folder (e.g. `codex`) gets none; when no tool of the project has one, `project add`/`edit`/`sync` warn `No agents folder: <tools>`.
 - `skillshare target` and `collect` ignore these; use `skillshare project` or the dashboard's Projects page.
 - MCP for the same folders lives under `mcp.projects` (see [mcp.md](mcp.md)).
 
@@ -263,7 +278,7 @@ targets:
 
 **Pattern syntax:** `filepath.Match` globs — `*` matches any non-separator chars, `?` matches single char.
 
-**Precedence:** Include filters apply first (whitelist), then exclude filters remove from that set. No filters = all matching resources. Agent filters require a target with an agents path, and they are ignored in `symlink` mode.
+**Precedence:** Include filters apply first (whitelist), then exclude filters remove from that set. No filters = all matching resources. Agent filters require a target with an agents path, and they are ignored in `symlink` mode. `sync` and `doctor` warn when an include pattern matches nothing, or when exclude removes everything include selected (for example `include: [tdd]` with `exclude: ["t*"]`), since that target then receives nothing. An include list with an exclude pattern made only of `*` (such as `exclude: ["*"]`) is invalid config: sync skips the target, and the `target` and `project` commands and the dashboard refuse to save it.
 
 ## Skill-Level Targets
 
