@@ -906,3 +906,32 @@
 {"ts":"2026-12-09T15:49:52+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"kind":"","scope":"ui","targets_failed":0,"targets_total":8},"status":"ok","ms":267}
 {"ts":"2026-12-09T15:55:24+08:00","cmd":"sync","args":{"dry_run":true,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":270}
 {"ts":"2026-12-09T15:55:33+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":656}
+{"ts":"2026-12-09T15:57:19+08:00","cmd":"push","args":{"dry_run":false,"message":"Update skills","scope":"ui"},"status":"ok","ms":13546}
+{"ts":"2026-12-09T16:03:35+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":379}
+{"ts":"2026-12-09T16:03:37+08:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":8}
+{"ts":"2026-12-09T16:03:40+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":486}
+{"ts":"2026-12-09T16:03:40+08:00","cmd":"sync mcp","status":"ok","ms":532}
+{"ts":"2026-12-09T16:03:46+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":222}
+{"ts":"2026-12-09T16:03:46+08:00","cmd":"sync mcp","status":"ok","ms":253}
+{"ts":"2026-12-09T16:03:56+08:00","cmd":"uninstall","args":{"name":"docx","succeeded":1},"status":"ok","ms":99}
+{"ts":"2026-12-09T16:03:56+08:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"error","msg":"1 item failed to check","ms":19489}
+{"ts":"2026-12-09T16:04:01+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":1326}
+{"ts":"2026-12-09T16:04:02+08:00","cmd":"uninstall","args":{"name":"pptx","succeeded":1},"status":"ok","ms":372}
+{"ts":"2026-12-09T16:04:04+08:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":9}
+{"ts":"2026-12-09T16:04:14+08:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":10692}
+{"ts":"2026-12-09T16:04:17+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":560}
+{"ts":"2026-12-09T16:04:22+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":209}
+{"ts":"2026-12-09T16:04:22+08:00","cmd":"sync mcp","status":"ok","ms":244}
+{"ts":"2026-12-09T16:04:24+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":369}
+{"ts":"2026-12-09T16:05:14+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":159}
+{"ts":"2026-12-09T16:05:21+08:00","cmd":"uninstall","args":{"name":"xlsx","succeeded":1},"status":"ok","ms":147}
+{"ts":"2026-12-09T16:05:25+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":94}
+{"ts":"2026-12-09T16:05:26+08:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":12}
+{"ts":"2026-12-09T16:05:31+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":211}
+{"ts":"2026-12-09T16:05:31+08:00","cmd":"sync mcp","status":"ok","ms":244}
+{"ts":"2026-12-09T16:05:37+08:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":10863}
+{"ts":"2026-12-09T16:05:38+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"scope":"global","targets_failed":0,"targets_total":8},"status":"ok","ms":212}
+{"ts":"2026-12-09T16:05:38+08:00","cmd":"sync mcp","status":"ok","ms":354}
+{"ts":"2026-12-09T16:05:40+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":572}
+{"ts":"2026-12-09T16:05:43+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":154}
+{"ts":"2026-12-09T16:05:54+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":331}
