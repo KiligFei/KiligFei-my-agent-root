@@ -32,6 +32,14 @@
       "name": "figma-mcp-go",
       "hash": "e0193164f70b858bdd458a50f7631fdf97791e158830ca7c88c62478adaf1239",
       "root": ""
+    },
+    "fbed193af9dd493a0b0eb3c6b49354b25b4e4520e1e7bf3718ea69fce4d3d307": {
+      "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+      "target": "antigravity",
+      "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.gemini\\config\\mcp_config.json",
+      "name": "figma-mcp-go",
+      "hash": "e0193164f70b858bdd458a50f7631fdf97791e158830ca7c88c62478adaf1239",
+      "root": ""
     }
   }
 }

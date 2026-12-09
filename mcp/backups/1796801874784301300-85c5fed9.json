@@ -1,0 +1,19 @@
+{
+  "id": "1796801874784301300-85c5fed9",
+  "owner": "C:\\Users\\we.DESKTOP-RI1M6TQ\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "antigravity",
+  "path": "C:\\Users\\we.DESKTOP-RI1M6TQ\\.gemini\\config\\mcp_config.json",
+  "before": {
+    "figma-mcp-go": null
+  },
+  "after": {
+    "figma-mcp-go": {
+      "args": [
+        "-y",
+        "@vkhanhqui/figma-mcp-go@latest"
+      ],
+      "command": "npx"
+    }
+  },
+  "ownership": {}
+}

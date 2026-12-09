@@ -882,3 +882,20 @@
 {"ts":"2026-12-09T15:17:36+08:00","cmd":"target","args":{"action":"add","name":"antigravity","scope":"ui","target":"C:\\Users\\we.DESKTOP-RI1M6TQ\\.gemini\\config\\skills"},"status":"ok","ms":121}
 {"ts":"2026-12-09T15:17:43+08:00","cmd":"target","args":{"action":"add","name":"antigravity-cli","scope":"ui","target":"C:\\Users\\we.DESKTOP-RI1M6TQ\\.gemini\\antigravity-cli\\skills"},"status":"ok","ms":82}
 {"ts":"2026-12-09T15:17:57+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"kind":"","scope":"ui","targets_failed":0,"targets_total":8},"status":"ok","ms":204}
+{"ts":"2026-12-09T15:18:13+08:00","cmd":"push","args":{"dry_run":false,"message":"Update skills","scope":"ui"},"status":"ok","ms":12323}
+{"ts":"2026-12-09T15:19:17+08:00","cmd":"target","args":{"action":"settings","name":"antigravity","scope":"ui","skills_enabled":true},"status":"ok","ms":44}
+{"ts":"2026-12-09T15:19:24+08:00","cmd":"target","args":{"action":"settings","name":"antigravity-cli","scope":"ui","skills_enabled":true},"status":"ok","ms":38}
+{"ts":"2026-12-09T15:19:29+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"kind":"","scope":"ui","targets_failed":0,"targets_total":8},"status":"ok","ms":265}
+{"ts":"2026-12-09T15:21:14+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":331}
+{"ts":"2026-12-09T15:21:18+08:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":9}
+{"ts":"2026-12-09T15:21:20+08:00","cmd":"check","args":{"errors":0,"repos_checked":0,"scope":"global","skills_checked":0,"updates_available":0},"status":"ok","ms":2131}
+{"ts":"2026-12-09T15:21:33+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":221}
+{"ts":"2026-12-09T15:21:53+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":153}
+{"ts":"2026-12-09T15:22:13+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":122}
+{"ts":"2026-12-09T15:22:33+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":205}
+{"ts":"2026-12-09T15:22:53+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":226}
+{"ts":"2026-12-09T15:27:53+08:00","cmd":"diff","args":{"scope":"global"},"status":"ok","ms":349}
+{"ts":"2026-12-09T15:34:54+08:00","cmd":"target","args":{"action":"settings","copies":0,"kept":0,"name":"antigravity","removed":16,"scope":"ui","skills_enabled":false},"status":"ok","ms":113}
+{"ts":"2026-12-09T15:35:22+08:00","cmd":"sync","args":{"dry_run":false,"force":false,"kind":"","scope":"ui","targets_failed":0,"targets_total":8},"status":"ok","ms":394}
+{"ts":"2026-12-09T15:37:49+08:00","cmd":"mcp configure","args":{"scope":"ui"},"status":"ok","ms":27}
+{"ts":"2026-12-09T15:37:54+08:00","cmd":"mcp configure","args":{"scope":"ui"},"status":"ok","ms":144}
